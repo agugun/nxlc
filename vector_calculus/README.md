@@ -6,9 +6,9 @@ A path through vector calculus in three notebooks: fields, derivatives and integ
 
 | Step | Notebook | Question it answers | Colab |
 |---|---|---|---|
-| 1 | [Basic_Vector_Field.ipynb](Basic_Vector_Field.ipynb) | What is a vector field, and how do we draw one? | [open](https://colab.research.google.com/github/agugun/axscnt-notebook/blob/main/vector_calculus/Basic_Vector_Field.ipynb) |
-| 2 | [Vector_Calculus_Differential.ipynb](Vector_Calculus_Differential.ipynb) | How does a field change **locally**, at each point? | [open](https://colab.research.google.com/github/agugun/axscnt-notebook/blob/main/vector_calculus/Vector_Calculus_Differential.ipynb) |
-| 3 | [Vector_Calculus_Integral.ipynb](Vector_Calculus_Integral.ipynb) | What is the **total** effect of a field along a curve, through a surface or inside a volume? | [open](https://colab.research.google.com/github/agugun/axscnt-notebook/blob/main/vector_calculus/Vector_Calculus_Integral.ipynb) |
+| 1 | [Basic_Vector_Field.ipynb](Basic_Vector_Field.ipynb) | What is a vector field, and how do we draw one? | [open](https://colab.research.google.com/github/agugun/nxlc/blob/main/vector_calculus/Basic_Vector_Field.ipynb) |
+| 2 | [Vector_Calculus_Differential.ipynb](Vector_Calculus_Differential.ipynb) | How does a field change **locally**, at each point? | [open](https://colab.research.google.com/github/agugun/nxlc/blob/main/vector_calculus/Vector_Calculus_Differential.ipynb) |
+| 3 | [Vector_Calculus_Integral.ipynb](Vector_Calculus_Integral.ipynb) | What is the **total** effect of a field along a curve, through a surface or inside a volume? | [open](https://colab.research.google.com/github/agugun/nxlc/blob/main/vector_calculus/Vector_Calculus_Integral.ipynb) |
 
 ## How every figure is organised
 

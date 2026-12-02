@@ -6,9 +6,9 @@ Three classic PDEs built on the vector calculus in [`../vector_calculus`](../vec
 
 | Step | Notebook | Type | Question it answers | Colab |
 |---|---|---|---|---|
-| 4 | [Diffusion_Equation.ipynb](Diffusion_Equation.ipynb) | parabolic | How do heat (rod, plate) and pressure (around a well) spread over time? | [open](https://colab.research.google.com/github/agugun/axscnt-notebook/blob/main/partial_differential_eq/Diffusion_Equation.ipynb) |
-| 5 | [Wave_Equation.ipynb](Wave_Equation.ipynb) | hyperbolic | How do vibrations travel along a string (1D) and across a drum (2D)? | [open](https://colab.research.google.com/github/agugun/axscnt-notebook/blob/main/partial_differential_eq/Wave_Equation.ipynb) |
-| 6 | [Laplace_Poisson_Equation.ipynb](Laplace_Poisson_Equation.ipynb) | elliptic | What is left once everything stops changing (steady temperature, steady pressure around wells)? | [open](https://colab.research.google.com/github/agugun/axscnt-notebook/blob/main/partial_differential_eq/Laplace_Poisson_Equation.ipynb) |
+| 4 | [Diffusion_Equation.ipynb](Diffusion_Equation.ipynb) | parabolic | How do heat (rod, plate) and pressure (around a well) spread over time? | [open](https://colab.research.google.com/github/agugun/nxlc/blob/main/partial_differential_eq/Diffusion_Equation.ipynb) |
+| 5 | [Wave_Equation.ipynb](Wave_Equation.ipynb) | hyperbolic | How do vibrations travel along a string (1D) and across a drum (2D)? | [open](https://colab.research.google.com/github/agugun/nxlc/blob/main/partial_differential_eq/Wave_Equation.ipynb) |
+| 6 | [Laplace_Poisson_Equation.ipynb](Laplace_Poisson_Equation.ipynb) | elliptic | What is left once everything stops changing (steady temperature, steady pressure around wells)? | [open](https://colab.research.google.com/github/agugun/nxlc/blob/main/partial_differential_eq/Laplace_Poisson_Equation.ipynb) |
 
 Steps 1 to 3 (fields, the differential notebook and the integral notebook) are in [`vector_calculus/`](../vector_calculus/README.md). "Step 2" and "step 3" below refer to them. Steps 4 and 5 can be read in either order. Step 6 is easiest after step 4, because it treats steady state as the end of diffusion.
 

@@ -1,4 +1,6 @@
-# axscnt-notebook
+# nxlc
+
+**N**otebook for e**X**perimental **L**ogic and **C**alculation.
 
 | Folder | Content |
 |---|---|
