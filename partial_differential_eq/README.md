@@ -1,6 +1,6 @@
 # Partial Differential Equations: elliptic, parabolic and hyperbolic
 
-Three classic PDEs built on the vector calculus in [`../vector_calculus`](../vector_calculus/README.md), one of each type. All three are built around the same operator, the Laplacian $\nabla^2 u$. What changes is the time derivative next to it, and that sets the type.
+Three classic PDEs built on the vector calculus in [`../vector_calculus`](../vector_calculus/README.md) and the Fourier analysis in [`../fourier_analysis`](../fourier_analysis/README.md), one of each type. All three are built around the same operator, the Laplacian $\nabla^2 u$. What changes is the time derivative next to it, and that sets the type.
 
 ![Learning path: Basic Vector Field, then Differential, then Integral, leading to the Diffusion, Wave and Laplace/Poisson equations](../vector_calculus/learning_path.svg)
 
@@ -10,7 +10,7 @@ Three classic PDEs built on the vector calculus in [`../vector_calculus`](../vec
 | 5 | [Wave_Equation.ipynb](Wave_Equation.ipynb) | hyperbolic | How do vibrations travel along a string (1D) and across a drum (2D)? | [open](https://colab.research.google.com/github/agugun/nxlc/blob/main/partial_differential_eq/Wave_Equation.ipynb) |
 | 6 | [Laplace_Poisson_Equation.ipynb](Laplace_Poisson_Equation.ipynb) | elliptic | What is left once everything stops changing (steady temperature, steady pressure around wells)? | [open](https://colab.research.google.com/github/agugun/nxlc/blob/main/partial_differential_eq/Laplace_Poisson_Equation.ipynb) |
 
-Steps 1 to 3 (fields, the differential notebook and the integral notebook) are in [`vector_calculus/`](../vector_calculus/README.md). "Step 2" and "step 3" below refer to them. Steps 4 and 5 can be read in either order. Step 6 is easiest after step 4, because it treats steady state as the end of diffusion.
+Steps 1 to 3 (fields, the differential notebook and the integral notebook) are in [`vector_calculus/`](../vector_calculus/README.md). The analytical (Fourier series) solutions, the `dstn` references and the stability limits use [`fourier_analysis/`](../fourier_analysis/README.md). "Step 2" and "step 3" below refer to them. Steps 4 and 5 can be read in either order. Step 6 is easiest after step 4, because it treats steady state as the end of diffusion.
 
 ## Classification: elliptic, parabolic, hyperbolic
 

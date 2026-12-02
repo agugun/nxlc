@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="350" viewBox="0 0 1250 350" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="480" viewBox="0 0 1250 480" font-family="Helvetica, Arial, sans-serif">
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
     </marker>
   </defs>
-  <rect width="1250" height="350" rx="12" fill="#ffffff"/>
+  <rect width="1250" height="480" rx="12" fill="#ffffff"/>
 
   <!-- Folder frames -->
   <g fill="none" stroke="#bbb" stroke-width="1.5" stroke-dasharray="6 4">
     <rect x="10" y="12" width="485" height="292" rx="12"/>
     <rect x="675" y="12" width="565" height="292" rx="12"/>
+    <rect x="10" y="345" width="485" height="100" rx="12"/>
   </g>
   <g font-size="13" fill="#777" font-family="Menlo, Consolas, monospace" text-anchor="middle">
     <text x="252" y="328">vector_calculus/</text>
     <text x="957" y="328">partial_differential_eq/</text>
+    <text x="252" y="466">fourier_analysis/</text>
   </g>
 
   <!-- Boxes -->
@@ -24,6 +26,7 @@
     <rect x="690" y="30"  width="240" height="90" rx="10" fill="#fbe9ec" stroke="#c23b52"/>
     <rect x="690" y="200" width="240" height="90" rx="10" fill="#efeafb" stroke="#6b4fbb"/>
     <rect x="990" y="30"  width="240" height="90" rx="10" fill="#e6f5f4" stroke="#2a9187"/>
+    <rect x="140" y="357" width="340" height="76" rx="10" fill="#fff6d9" stroke="#b8901f"/>
     <rect x="990" y="200" width="240" height="90" rx="10" fill="#f7f7f7" stroke="#aaa" stroke-dasharray="4 3"/>
   </g>
 
@@ -58,6 +61,12 @@
     <text x="1110" y="283" font-size="12" fill="#555">&gt; 0 hyperbolic: travels at speed c</text>
   </g>
 
+  <g text-anchor="middle" fill="#222">
+    <text x="310" y="385" font-size="16" font-weight="bold">F. Fourier Analysis</text>
+    <text x="310" y="405" font-size="12">series · DFT / FFT / DST · modes</text>
+    <text x="310" y="422" font-size="11" fill="#666">sin(kx) is an eigenfunction of ∇²</text>
+  </g>
+
   <!-- Prerequisite arrows -->
   <g stroke="#444" stroke-width="2" fill="none" marker-end="url(#arrow)">
     <path d="M210,145 C240,125 245,90 268,80"/>
@@ -67,6 +76,7 @@
     <path d="M480,100 C580,120 600,200 688,225"/>
     <path d="M480,215 C580,195 600,110 688,90"/>
     <path d="M930,75 L988,75"/>
+    <path d="M480,395 H760 V308"/>
   </g>
 
   <!-- Arrow labels -->
@@ -76,6 +86,11 @@
     <text x="500" y="258">energy, boundary forces</text>
     <text x="492" y="126">∇²u: tension restoring force</text>
     <text x="492" y="196">divergence theorem: conservation</text>
+  </g>
+
+  <g font-size="12" fill="#444" font-style="italic" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">
+    <text x="500" y="387">series solutions, dstn, stability limits,</text>
+    <text x="500" y="412">Jacobi factor (steps 4 to 6)</text>
   </g>
 
   <!-- Sibling comparison (not a prerequisite) -->
